@@ -13,6 +13,14 @@ const TERMOS = [
     ],
     contrasteA: "MVP ≠ produto mal feito",
     contrasteB: "É a versão mínima que já funciona.",
+    motion: {
+      passos: [
+        "O problema em uma frase",
+        "A sua barraca: a menor versão",
+        "Com pessoas reais",
+        "E só então construa a cabana"
+      ]
+    },
     video: "videos/mvp.mp4",
     poster: "videos/mvp.jpg",
     data: "novembro de 2026"
@@ -31,6 +39,14 @@ const TERMOS = [
     ],
     contrasteA: "ICP ≠ persona",
     contrasteB: "ICP é o perfil. Persona é a pessoa dentro dele.",
+    motion: {
+      passos: [
+        "Com quem você quer falar",
+        "O momento que essas pessoas vivem",
+        "As palavras que elas usam",
+        "O seu ICP em uma frase"
+      ]
+    },
     video: "videos/icp.mp4",
     poster: "videos/icp.jpg",
     data: "18/11/2026"
@@ -49,8 +65,69 @@ const TERMOS = [
     ],
     contrasteA: "JTBD ≠ ICP",
     contrasteB: "O ICP define quem. O JTBD revela o que essa pessoa quer resolver.",
+    motion: {
+      def: "O problema que a pessoa quer resolver e o resultado que ela espera.",
+      passos: [
+        "Se coloque no papel de quem busca",
+        "Como a pessoa resolve hoje",
+        "As palavras que ela usaria",
+        "O resultado que ela quer"
+      ]
+    },
     video: "videos/jtbd.mp4",
     poster: "videos/jtbd.jpg",
     data: "25/11/2026"
+  },
+  {
+    id: "persona", n: "04", termo: "Persona",
+    en: "Persona", pt: "Pessoa Representativa do Público",
+    definicao: "Retrato de uma pessoa que representa o seu público, com rotina, dúvidas, medos e a linguagem que ela usa.",
+    porque: "Sem persona, o conteúdo fala com todo mundo e não fala com ninguém.",
+    modelo: "Pensa na mesa do jantar do ICP. O ICP decide quem vem. A persona é uma dessas pessoas, sentada à sua frente: você vê a cara dela, sabe o que ela não come, percebe quando ela fica quieta. É nela que você pensa quando escreve o convite.",
+    aplicar: [
+      ["Imagine", "Uma pessoa só, dentro do seu ICP. Dê um nome, uma rotina e um momento de vida a ela."],
+      ["Descreva", "O dia dela: o que faz, o que a trava, o que ela já tentou e não deu certo."],
+      ["Escute", "As palavras que ela usa para falar do problema. Guarde as frases inteiras, do jeito que saíram."],
+      ["Escreva", "Para ela, e só para ela. Quando você consegue imaginar quem lê, o texto muda de tom."]
+    ],
+    contrasteA: "PERSONA ≠ ICP",
+    contrasteB: "O ICP define quem. A persona mostra como essa pessoa pensa.",
+    motion: {
+      passos: [
+        "Uma pessoa só, com nome e rotina",
+        "O dia dela e o que a trava",
+        "As palavras que ela usa",
+        "Para ela, e só para ela"
+      ]
+    },
+    video: "videos/persona.mp4",
+    poster: "videos/persona.jpg",
+    data: "02/12/2026"
+  },
+  {
+    id: "lead", n: "05", termo: "Lead",
+    en: "Lead", pt: "Contato Interessado",
+    definicao: "A pessoa ou a empresa que chega até você e se interessa por algo que você pode oferecer, um produto ou um serviço.",
+    porque: "Seguidor não é lead. Curtida não é lead. Lead é quem levantou a mão e te deu um caminho para continuar a conversa. É a diferença entre ter audiência e ter negócio.",
+    modelo: "Pensa no jantar do ICP outra vez. O ICP é quem você decidiu convidar. A persona é uma dessas pessoas, sentada à sua frente. O lead é quem respondeu o convite e disse que vem. Ainda não comeu nada, ainda pode desistir no caminho. Mas já te deu o telefone e um sim.",
+    aplicar: [
+      ["Ofereça", "Algo que valha o contato da pessoa: um material, um diagnóstico, uma conversa."],
+      ["Peça", "Só o que você vai usar. Cada campo a mais derruba o número de pessoas que preenchem."],
+      ["Responda", "Rápido. O interesse tem prazo de validade, e ele é curto."],
+      ["Separe", "Quem está pronto para comprar de quem só está estudando o assunto. Os dois são leads, e não se fala igual com eles."]
+    ],
+    contrasteA: "LEAD ≠ seguidor",
+    contrasteB: "Seguidor acompanha. Lead levantou a mão e deixou um contato.",
+    motion: {
+      passos: [
+        "Algo que valha o contato dela",
+        "Só o que você vai usar",
+        "Rápido, o interesse tem prazo",
+        "Quem já quer de quem só pesquisa"
+      ]
+    },
+    video: "videos/lead.mp4",
+    poster: "videos/lead.jpg",
+    data: "09/12/2026"
   }
 ];
