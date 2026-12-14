@@ -129,5 +129,31 @@ const TERMOS = [
     video: "videos/lead.mp4",
     poster: "videos/lead.jpg",
     data: "09/12/2026"
+    },
+  {
+    id: "cpl", n: "06", termo: "CPL",
+    en: "Cost Per Lead", pt: "Custo por Lead",
+    definicao: "Quanto custa, em média, cada lead que chega até você: o que você investiu dividido pelo número de leads.",
+    porque: "Muita gente olha só para o valor investido em mídia, e esse não é o custo real. Para o lead chegar, entram também o tempo de quem faz o marketing, o de quem faz as vendas, as ferramentas e os materiais. Sem somar tudo, o CPL parece menor do que é, e você repete ações que custam mais do que imagina.",
+    modelo: "Pensa no jantar do ICP mais uma vez. Você gastou R$ 200 com os convites e 10 pessoas disseram que vêm. Parece que cada sim custou R$ 20. Mas alguém passou a tarde ligando para cada convidado, e essas horas valem R$ 300. O custo real foi R$ 500, e cada sim custou R$ 50. Esse é o seu CPL.",
+    aplicar: [
+      ["Some", "Todos os custos da ação, no período: mídia, ferramentas, materiais e o tempo das pessoas envolvidas, do marketing às vendas."],
+      ["Conte", "Quantos leads chegaram por essa mesma ação, nesse mesmo período."],
+      ["Divida", "O total investido pelo número de leads. O resultado é o seu CPL."],
+      ["Compare", "O CPL de cada canal e de cada ação, olhando também quantos viraram cliente. Lead barato que nunca compra sai caro."]
+    ],
+    contrasteA: "Custo real ≠ custo da mídia",
+    contrasteB: "O CPL é a soma de todos os custos reais da ação e não apenas o investimento em mídia.",
+    motion: {
+      passos: [
+        "Todos os custos da ação",
+        "Os leads da mesma ação",
+        "Investimento ÷ leads",
+        "Cada canal e quem comprou"
+      ]
+    },
+    video: "videos/cpl.mp4",
+    poster: "videos/cpl.jpg",
+    data: "16/12/2026"
   }
 ];
